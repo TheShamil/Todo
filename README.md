@@ -2,13 +2,11 @@
 
 Android-приложение для управления задачами на **Kotlin** и **Jetpack Compose**. Построено по принципам **Clean Architecture** и разделено на три Gradle-модуля: `app`, `domain`, `data`.
 
-<!--
 Добавь скриншоты в папку docs/screenshots и раскомментируй:
 
 | Todo | Completed | Settings |
 |------|-----------|----------|
-| <img src="docs/screenshots/todo.png" width="240"> | <img src="docs/screenshots/completed.png" width="240"> | <img src="docs/screenshots/settings.png" width="240"> |
--->
+| <img src="docs/screenshots/todo.jpg" width="240"> | <img src="docs/screenshots/completed.jpg" width="240"> | <img src="docs/screenshots/settings.jpg" width="240"> |
 
 ## Возможности
 
